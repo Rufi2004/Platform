@@ -1,0 +1,47 @@
+{
+  "title": "Title for the topic can extend to two lines in this header",
+  "converse": "Converse",
+  "todayQuestion": "Today's Question",
+  "candidatesResponse": "Candidates Response",
+
+  "home": "HOME",
+  "homeSub": "Fiber & AirFiber",
+
+  "mobile": "MOBILE",
+  "mobileSub": "True 5G speeds",
+
+  "entertainment": "ENTERTAINMENT",
+  "entSub": "TV, music & games",
+
+  "finance": "FINANCE",
+  "financeSub": "One-stop finance",
+
+  "news": "NEWS",
+  "newsSub": "Live updates",
+
+  "shopping": "SHOPPING",
+  "shoppingSub": "Best deals",
+
+  "mutual": "MUTUAL FUNDS",
+  "mutualSub": "JioBlackRock",
+
+  "offers": "OFFERS",
+  "offersSub": "Exclusive offers",
+
+  "newUser": "New user",
+  "signUp": "Sign Up",
+  "existingUser": "Existing user",
+  "login": "Login",
+  "mobileNumber": "Mobile #",
+  "submit": "Submit",
+  "otp": "OTP",
+  "name": "Name :",
+  "dob": "D.O.B :",
+  "gender": "Gender :",
+  "location": "Location :",
+  "enterState": "Enter State",
+  "enterDistrict": "Enter District",
+  "enterZone": "Enter Zone",
+  "english": "English",
+  "tamil": "தமிழ்"
+}
