@@ -4,14 +4,14 @@ import 'package:web_socket_channel/web_socket_channel.dart';
 
 import 'login_screen.dart';
 
-class VoiceScreen extends StatefulWidget {
-  const VoiceScreen({super.key});
+class VoiceInteractionPage extends StatefulWidget {
+  const VoiceInteractionPage({super.key});
 
   @override
-  State<VoiceScreen> createState() => _VoiceScreenState();
+  State<VoiceInteractionPage> createState() => _VoiceInteractionPageState();
 }
 
-class _VoiceScreenState extends State<VoiceScreen> {
+class _VoiceInteractionPageState extends State<VoiceInteractionPage> {
   final stt.SpeechToText _speech = stt.SpeechToText();
 
   WebSocketChannel? channel;

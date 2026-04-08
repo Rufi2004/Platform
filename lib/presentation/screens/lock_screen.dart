@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:graph_view/presentation/screens/home_screen.dart';
+import 'package:graph_view/presentation/screens/signup.dart';
 import 'package:graph_view/presentation/screens/login_screen.dart';
 
 
@@ -63,7 +63,7 @@ class LockScreen extends StatelessWidget {
                   Navigator.push(
                     context,
                     MaterialPageRoute(
-                      builder: (_) => HomeScreen(onLocaleChange: onLocaleChange),
+                      builder: (_) => SignupPage(onLocaleChange: onLocaleChange),
                     ),
                   );
                 },

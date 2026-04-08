@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'login_screen.dart';
 import 'scrollable_screen.dart';
-import 'tree_screen.dart'; // ✅ IMPORT TREE SCREEN
+import 'demographics.dart'; // ✅ IMPORT TREE SCREEN
 
 void main() {
   runApp(const MyApp());
@@ -34,7 +34,7 @@ class _JioHomeScreenState extends State<JioHomeScreen> {
     Navigator.push(
       context,
       MaterialPageRoute(
-        builder: (_) => const TreeScreen(), // 🚀 NAVIGATE HERE
+        builder: (_) => const DemographicsPage(), // 🚀 NAVIGATE HERE
       ),
     );
   }
@@ -94,7 +94,7 @@ class _JioHomeScreenState extends State<JioHomeScreen> {
       padding: const EdgeInsets.all(16),
       decoration: BoxDecoration(
         borderRadius: BorderRadius.circular(20),
-        color: Colors.white.withOpacity(0.6),
+        color: Colors.white.withAlpha((0.6 * 255).round()),
       ),
       child: const Row(
         children: [

@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:graph_view/presentation/screens/tree_screen.dart';
+import 'package:graph_view/presentation/screens/demographics.dart';
 
 const String _dummyPhone = '987654321';
 const String _dummyCode = '123456';
@@ -64,7 +64,7 @@ class _OtpScreenState extends State<OtpScreen> {
       Navigator.pushReplacement(
         context,
         PageRouteBuilder(
-          pageBuilder: (_, _, _) => const TreeScreen(),
+          pageBuilder: (_, _, _) => const DemographicsPage(),
           transitionsBuilder: (_, anim, _, child) =>
               FadeTransition(opacity: anim, child: child),
           transitionDuration: const Duration(milliseconds: 400),

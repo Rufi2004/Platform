@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import '../../data/models/tree_node_model.dart';
 
-class NodeScreen extends StatelessWidget {
+class DetailsPage extends StatelessWidget {
   final TreeNode node;
 
-  const NodeScreen({super.key, required this.node});
+  const DetailsPage({super.key, required this.node});
 
   /// 🧠 DESCRIPTION MAP (CLEAN & SCALABLE)
   static const Map<String, String> descriptions = {

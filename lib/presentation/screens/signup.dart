@@ -2,18 +2,18 @@ import 'package:flutter/material.dart';
 import '../../l10n/app_localizations.dart';
 import '../widgets/common_widgets.dart';
 import 'otp2_screen.dart';
-import 'signup2_screen.dart';
+import 'profile.dart';
 
-class HomeScreen extends StatefulWidget {
+class SignupPage extends StatefulWidget {
   final void Function(Locale) onLocaleChange;
 
-  const HomeScreen({super.key, required this.onLocaleChange});
+  const SignupPage({super.key, required this.onLocaleChange});
 
   @override
-  State<HomeScreen> createState() => _HomeScreenState();
+  State<SignupPage> createState() => _SignupPageState();
 }
 
-class _HomeScreenState extends State<HomeScreen> {
+class _SignupPageState extends State<SignupPage> {
   bool _isEnglish = true;
 
   void _switchLanguage(bool toEnglish) {
@@ -67,7 +67,7 @@ class _HomeScreenState extends State<HomeScreen> {
                     Navigator.push(
                       context,
                       MaterialPageRoute(
-                        builder: (_) => SignupScreen(
+                        builder: (_) => ProfilePage(
                           onLocaleChange: widget.onLocaleChange,
                           isEnglish: _isEnglish,
                         ),

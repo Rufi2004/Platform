@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import '../../l10n/app_localizations.dart';
 import '../widgets/common_widgets.dart';
-import 'cart.dart';
+import 'dashboard.dart';
 
 class OtpScreen extends StatefulWidget {
   final void Function(Locale) onLocaleChange;
@@ -185,7 +185,7 @@ class _OtpScreenState extends State<OtpScreen> {
                     Navigator.pushReplacement(
                       context,
                       MaterialPageRoute(
-                        builder: (_) => CartPage(
+                        builder: (_) => DashboardPage(
                           onLocaleChange: widget.onLocaleChange,
                           isEnglish: _isEnglish,
                         ),

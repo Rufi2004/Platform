@@ -1,23 +1,24 @@
 import 'package:flutter/material.dart';
 import '../../l10n/app_localizations.dart';
 import '../widgets/common_widgets.dart';
-import 'home2_screen.dart'; // 👈 IMPORT THIS
+import 'home2_screen.dart';
+import 'demographics.dart'; // 👈 ADD THIS
 
-class CartPage extends StatefulWidget {
+class DashboardPage extends StatefulWidget {
   final void Function(Locale) onLocaleChange;
   final bool isEnglish;
 
-  const CartPage({
+  const DashboardPage({
     super.key,
     required this.onLocaleChange,
     this.isEnglish = true,
   });
 
   @override
-  State<CartPage> createState() => _CartPageState();
+  State<DashboardPage> createState() => _DashboardPageState();
 }
 
-class _CartPageState extends State<CartPage> {
+class _DashboardPageState extends State<DashboardPage> {
   late bool _isEnglish;
 
   @override
@@ -86,7 +87,7 @@ class _CartPageState extends State<CartPage> {
     Color(0xFFFFEBEE),
   ];
 
-  /// 🧩 GRID
+  /// 🧩 GRID (UPDATED WITH NAVIGATION)
   Widget buildGrid(BuildContext context) {
     final t = AppLocalizations.of(context)!;
 
@@ -115,11 +116,22 @@ class _CartPageState extends State<CartPage> {
         ),
         itemBuilder: (context, index) {
           final item = items[index];
-          return buildCard(
-            item[0] as String,
-            item[1] as String,
-            item[2] as IconData,
-            pastelColors[index],
+
+          return GestureDetector(
+            onTap: () {
+              Navigator.push(
+                context,
+                MaterialPageRoute(
+                  builder: (_) => const DemographicsPage(),
+                ),
+              );
+            },
+            child: buildCard(
+              item[0] as String,
+              item[1] as String,
+              item[2] as IconData,
+              pastelColors[index],
+            ),
           );
         },
       ),
@@ -221,7 +233,6 @@ class _CartPageState extends State<CartPage> {
               buildTopActions(context),
               buildGrid(context),
 
-              /// 🔥 NEW BUTTON HERE
               buildToggleButton(),
 
               const SizedBox(height: 20),

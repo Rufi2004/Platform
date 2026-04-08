@@ -2,21 +2,21 @@ import 'package:flutter/material.dart';
 import '../../l10n/app_localizations.dart';
 import '../widgets/common_widgets.dart';
 
-class Login2Screen extends StatefulWidget {
+class OptPage extends StatefulWidget {
   final void Function(Locale) onLocaleChange;
   final bool isEnglish;
 
-  const Login2Screen({
+  const OptPage({
     super.key,
     required this.onLocaleChange,
     this.isEnglish = true,
   });
 
   @override
-  State<Login2Screen> createState() => _Login2ScreenState();
+  State<OptPage> createState() => _OptPageState();
 }
 
-class _Login2ScreenState extends State<Login2Screen> {
+class _OptPageState extends State<OptPage> {
   late bool _isEnglish;
   final _mobileController = TextEditingController();
   final List<TextEditingController> _otpControllers =

@@ -5,21 +5,21 @@ import '../../data/models/user_model.dart';
 import '../widgets/common_widgets.dart';
 import 'otp2_screen.dart';
 
-class SignupScreen extends StatefulWidget {
+class ProfilePage extends StatefulWidget {
   final void Function(Locale) onLocaleChange;
   final bool isEnglish;
 
-  const SignupScreen({
+  const ProfilePage({
     super.key,
     required this.onLocaleChange,
     required this.isEnglish,
   });
 
   @override
-  State<SignupScreen> createState() => _SignupScreenState();
+  State<ProfilePage> createState() => _ProfilePageState();
 }
 
-class _SignupScreenState extends State<SignupScreen> {
+class _ProfilePageState extends State<ProfilePage> {
   late bool _isEnglish;
 
   final _nameController = TextEditingController();

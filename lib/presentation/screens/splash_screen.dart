@@ -134,7 +134,7 @@ class _SplashScreenState extends State<SplashScreen>
                     /// ARROWS
                     AnimatedBuilder(
                       animation: _arrow,
-                      builder: (_, __) => CustomPaint(
+                      builder: (_, _) => CustomPaint(
                         size: Size.infinite,
                         painter: ArrowPainter(
                           center: center,
@@ -242,6 +242,8 @@ class ArrowPainter extends CustomPainter {
 // CHARITY ICON
 // ─────────────────────────────────────────────
 class CharityIcon extends StatelessWidget {
+  const CharityIcon({super.key});
+
   @override
   Widget build(BuildContext context) {
     return CustomPaint(painter: CharityPainter(), size: const Size(40, 40));

@@ -198,29 +198,21 @@
 //   bool _containsNode(TreeNode parent, TreeNode target) {
 //     if (parent == target) return true;
 
-//     for (var child in parent.children) {
-//       if (_containsNode(child, target)) return true;
-//     }
-
-//     return false;
-//   }
-// }
-
 import 'package:flutter/material.dart';
 import 'package:graphview/GraphView.dart';
 import '../../logic/tree_builder.dart';
 import '../../data/models/tree_node_model.dart';
-import 'voice_screen.dart';
-import 'node_screen.dart'; // 👈 ADD THIS
+import 'voice_interaction.dart';
+import 'details.dart'; // 👈 ADD THIS
 
-class TreeScreen extends StatefulWidget {
-  const TreeScreen({super.key});
+class DemographicsPage extends StatefulWidget {
+  const DemographicsPage({super.key});
 
   @override
-  State<TreeScreen> createState() => _TreeScreenState();
+  State<DemographicsPage> createState() => _DemographicsPageState();
 }
 
-class _TreeScreenState extends State<TreeScreen> {
+class _DemographicsPageState extends State<DemographicsPage> {
   Graph graph = Graph()..isTree = true;
   final BuchheimWalkerConfiguration builder =
       BuchheimWalkerConfiguration();
@@ -262,7 +254,7 @@ class _TreeScreenState extends State<TreeScreen> {
                 Navigator.push(
                   context,
                   MaterialPageRoute(
-                    builder: (context) => const VoiceScreen(),
+                    builder: (context) => const VoiceInteractionPage(),
                   ),
                 );
               },
@@ -371,7 +363,7 @@ class _TreeScreenState extends State<TreeScreen> {
               Navigator.push(
                 context,
                 MaterialPageRoute(
-                  builder: (context) => NodeScreen(node: node),
+                  builder: (context) => DetailsPage(node: node),
                 ),
               );
             }

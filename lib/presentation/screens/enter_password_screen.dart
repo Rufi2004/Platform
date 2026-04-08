@@ -1,6 +1,6 @@
 
 import 'package:flutter/material.dart';
-import 'package:graph_view/presentation/screens/tree_screen.dart';
+import 'package:graph_view/presentation/screens/demographics.dart';
 import 'app_state.dart';
 
 class EnterPasswordScreen extends StatefulWidget {
@@ -41,7 +41,7 @@ class _EnterPasswordScreenState extends State<EnterPasswordScreen> {
       if (enteredPassword == registeredPassword) {
         Navigator.pushReplacement(
           context,
-          MaterialPageRoute(builder: (_) => const TreeScreen()),
+          MaterialPageRoute(builder: (_) => const DemographicsPage()),
         );
       } else {
         setState(() {
@@ -53,7 +53,7 @@ class _EnterPasswordScreenState extends State<EnterPasswordScreen> {
       // ✅ CASE 2: Added email → allow ANY password
       Navigator.pushReplacement(
         context,
-        MaterialPageRoute(builder: (_) => const TreeScreen()),
+        MaterialPageRoute(builder: (_) => const DemographicsPage()),
       );
     }
   }
