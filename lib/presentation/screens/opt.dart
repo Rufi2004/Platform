@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import '../../l10n/app_localizations.dart';
 import '../widgets/common_widgets.dart';
+import 'profile.dart';
 
 class OptPage extends StatefulWidget {
   final void Function(Locale) onLocaleChange;
@@ -156,6 +157,25 @@ class _OptPageState extends State<OptPage> {
                     ),
                   );
                 }),
+              ),
+
+              const SizedBox(height: 24),
+
+              Center(
+                child: SubmitButton(
+                  label: l.submit,
+                  onPressed: () {
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(
+                        builder: (_) => ProfilePage(
+                          onLocaleChange: widget.onLocaleChange,
+                          isEnglish: widget.isEnglish,
+                        ),
+                      ),
+                    );
+                  },
+                ),
               ),
             ],
           ),

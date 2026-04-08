@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import '../../l10n/app_localizations.dart';
 import '../widgets/common_widgets.dart';
+import 'opt.dart';
 import 'otp2_screen.dart';
-import 'profile.dart';
 
 class SignupPage extends StatefulWidget {
   final void Function(Locale) onLocaleChange;
@@ -67,7 +67,7 @@ class _SignupPageState extends State<SignupPage> {
                     Navigator.push(
                       context,
                       MaterialPageRoute(
-                        builder: (_) => ProfilePage(
+                        builder: (_) => OptPage(
                           onLocaleChange: widget.onLocaleChange,
                           isEnglish: _isEnglish,
                         ),
